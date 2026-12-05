@@ -4,10 +4,10 @@ services:
     container_name: canchas-db
     environment:
       POSTGRES_DB: canchas
-      POSTGRES_USER: root@proyecto
+      POSTGRES_USER: root_proyecto
       POSTGRES_PASSWORD: abc123
     ports:
-      - "5432:5432"
+      - "5433:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
 

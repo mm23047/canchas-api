@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: canchas-api
+  datasource:
+    url: jdbc:postgresql://localhost:5433/canchas
+    username: root_proyecto
+    password: abc123
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+app:
+  jwt:
+    # genera uno propio con: openssl rand -base64 32
+    secret: ${JWT_SECRET:ZGV2LW9ubHktc2VjcmV0LWNoYW5nZS1tZS1pbi1wcm9kLTMyYnl0ZXM=}
+    expiration-ms: 3600000
+  cors:
+    allowed-origin: http://localhost:5173
