@@ -9,5 +9,4 @@ class CanchasApiApplicationTests {
     @Test
     void contextLoads() {
     }
-
 }

@@ -1,1 +1,15 @@
-services: { }
+services:
+  db:
+    image: postgres:16
+    container_name: canchas-db
+    environment:
+      POSTGRES_DB: canchas
+      POSTGRES_USER: root@proyecto
+      POSTGRES_PASSWORD: abc123
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
