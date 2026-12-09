@@ -13,6 +13,10 @@ spring:
     enabled: true
 
 app:
+  reservas:
+    dias-anticipacion: 7      # se puede reservar hasta 1 semana antes
+    max-horas-seguidas: 3
+    minutos-para-pagar: 10
   jwt:
     # genera uno propio con: openssl rand -base64 32
     secret: ${JWT_SECRET:ZGV2LW9ubHktc2VjcmV0LWNoYW5nZS1tZS1pbi1wcm9kLTMyYnl0ZXM=}
