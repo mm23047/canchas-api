@@ -23,3 +23,8 @@ app:
     expiration-ms: 3600000
   cors:
     allowed-origin: http://localhost:5173
+  admin:
+    nombre: Administrador
+    usuario: admin
+    # solo para desarrollo; en producción se define la variable de entorno ADMIN_PASSWORD
+    password: ${ADMIN_PASSWORD:admin123}
